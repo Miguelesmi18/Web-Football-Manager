@@ -1,37 +1,48 @@
-# ⚽ Web Football Manager
+# Football Manager
 
-Plataforma web interactiva para la gestión de equipos, jugadoras, cuerpo técnico, plantilla, resultados de partidos y tabla de clasificación. 
+> Gestor de una liga de fútbol femenino de 1.º de DAM: app en Java con login por roles y una web que muestra plantillas, resultados y clasificación a partir de JSON.
 
-Este proyecto fue desarrollado como parte del módulo de **Lenguajes de Marcas y Sistemas de Gestión de Información (DAW)** para demostrar habilidades en maquetación web, maquetación responsiva y organización de datos.
+> **Proyecto en pareja.**
+
+![Estado](https://img.shields.io/badge/estado-Terminado-1F6BFF?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white&style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white&style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=flat-square)
+
+![Captura de Football Manager](docs/captura.webp)
+
+## Qué hace
+
+Gestor de una liga de fútbol femenino de 1.º de DAM: app en Java con login por roles y una web que muestra plantillas, resultados y clasificación a partir de JSON.
+
+## Tecnologías
+
+Java · HTML · CSS · JavaScript · JSON · Figma
+
+## Cómo ejecutarlo
+
+```bash
+# App Java (JDK 17 o superior):
+git clone https://github.com/Miguelesmi18/FootballManager-DAM1-APP.git
+# abre la carpeta "Football Manager" en IntelliJ IDEA y ejecuta src/Main.java
+# Web:
+git clone https://github.com/Miguelesmi18/Web-Football-Manager.git
+# sírvela con un servidor local (p. ej. python3 -m http.server) y abre index.html
+```
+
+## Qué hice yo
+
+- Mi parte: participé en todo el proyecto; en la app Java programé las clases Persona, Jugador y Entrenador.
+- App de consola en Java con login por roles (administrador y gestor de equipos): altas, consultas, simulación de liga y datos guardados en ficheros.
+- Web en HTML, CSS y JavaScript que genera la plantilla, los resultados y la clasificación a partir de JSON.
+
+## Estado
+
+Terminado · 2025–26
 
 ---
 
-## 🚀 Funcionalidades Principales
-
-* **📋 Formulario de Alta:** Registro e incorporación de nuevas jugadoras y entrenadores a la base del club.
-* **👥 Gestión de Plantilla:** Visualización clara de los equipos con sus respectivas jugadoras e información del entrenador/a a cargo.
-* **🏟️ Resultados de Partidos:** Registro histórico y detalle de los encuentros disputados (escudo del equipo rival, minutos jugados, goles anotados, tiempo y detalles del partido).
-* **🏆 Tabla de Clasificación:** Tabla dinámica de posiciones ordenada por mayor puntaje en la liga.
-* **🧩 Navegación Fluida:** Header interactivo con enlaces directos a las diferentes secciones y un Footer estructurado.
-
----
-
-## 🛠️ Tecnologías Utilizadas
-
-* **HTML5:** Estructura semántica base para el maquetado principal del sitio.
-* **CSS3:** Maquetación responsiva, estilos visuales y adaptabilidad.
-* **JavaScript (Vanilla):** Generación y manipulación dinámica del DOM mediante bloques `div` para renderizar las plantillas, la clasificación y los resultados.
-* **JSON:** Estructura de datos para almacenar la información de los equipos, jugadoras y partidos.
-
----
-
-## 📂 Estructura del Proyecto
-
-```text
-├── Css/                  # Hojas de estilo
-├── Html/                 # Vistas y archivos HTML secundarios
-├── Imagenes/             # Escudos de equipos y recursos gráficos
-├── JavaScript/           # Lógica y scripts interactivos
-├── JSON/                 # Datos estructurados (jugadoras, equipos, etc.)
-├── index.html            # Página principal / Layout base
-└── README.md             # Documentación del proyecto
+Hecho por **Miguel Martínez Costa** · [Portafolio](https://miguelesmi18.github.io/#proyectos/football-manager) · [LinkedIn](https://www.linkedin.com/in/miguel-martinez-costa-6265662ba)
