@@ -7,7 +7,7 @@ function crearEquipoStats(nombre, escudo) {
     return { nombre: nombre, escudo: escudo, pj: 0, pg: 0, pe: 0, pp: 0, gf: 0, gc: 0, pts: 0 };
 }
 
-fetch("../json/FM_partits_fem.json")
+fetch("../JSON/FM_partits_fem.json")
     .then(function (response) { return response.json(); })
     .then(function (partidos) {
 
@@ -111,7 +111,7 @@ fetch("../json/FM_partits_fem.json")
 
 // ---------- MEJORES JUGADORAS ----------
 
-fetch("../json/jugadores.json")
+fetch("../JSON/jugadores.json")
     .then(function (response) { return response.json(); })
     .then(function (equipos) {
 
